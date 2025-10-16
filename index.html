@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Brian Tours - Uganda & Rwanda Safari Holidays & Tours</title>
+<meta name="description" content="Explore Uganda and Rwanda with Brian Tours. Gorilla trekking, wildlife safaris, and adventure tours across these beautiful African countries." />
+
+<!-- Stylesheets (Bootstrap, FontAwesome, Custom) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.0.2/css/bootstrap.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans&family=Lato&display=swap" rel="stylesheet" />
+
+<!-- Custom Styles -->
+<style>
+  body {
+    font-family: 'Lato', sans-serif;
+    margin-top: 70px; /* for fixed header space */
+  }
+  /* Header styles */
+  header {
+    background-color: #2e7d32; /* deep green */
+  }
+  .logo img {
+    max-width: 150px;
+  }
+  nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  /* Hero styles */
+  .set-bg {
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+  }
+  .hero-section {
+    background-color: #388e3c; /* lighter green background */
+  }
+  /* Sections */
+  section {
+    padding: 60px 0;
+  }
+  /* Section titles */
+  h2 {
+    color: #2e7d32;
+  }
+  /* Buttons */
+  .btn-primary {
+    background-color: #66bb6a;
+    border-color: #66bb6a;
+  }
+  /* Footer styles */
+  footer {
+    background-color: #1b5e20; /* dark green */
+  }
+  footer a {
+    color: #aed581;
+  }
+  /* Mobile menu styles */
+  #mobileMenu {
+    background-color: #388e3c;
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="fixed-top py-2">
+  <div class="container d-flex justify-content-between align-items-center">
+    <!-- Logo Placeholder -->
+    <a href="/" class="logo">
+      <img src="https://via.placeholder.com/150x50?text=Your+Logo" alt="Brian Tours Logo" />
+    </a>
+    <!-- Desktop Navigation -->
+    <nav class="d-none d-md-flex">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#tours">Tours</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <!-- Book Now Button -->
+    <a href="#booking" class="btn btn-primary d-none d-md-block">Book Now</a>
+    <!-- Mobile menu toggle -->
+    <button class="btn btn-outline-light d-block d-md-none" id="menu-toggle"><i class="fa fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" style="display:none; position:fixed; top:70px; right:0; width:200px; height:auto; z-index:999;">
+  <a href="#home" class="d-block p-3 border-bottom text-white">Home</a>
+  <a href="#services" class="d-block p-3 border-bottom text-white">Services</a>
+  <a href="#destinations" class="d-block p-3 border-bottom text-white">Destinations</a>
+  <a href="#tours" class="d-block p-3 border-bottom text-white">Tours</a>
+  <a href="#about" class="d-block p-3 border-bottom text-white">About</a>
+  <a href="#contact" class="d-block p-3 text-white">Contact</a>
+</div>
+
+<!-- Hero Section -->
+<section class="set-bg hero-section" style="background-image: url('https://via.placeholder.com/1200x600?text=Uganda+and+Rwanda+Safari'); text-align:center; padding:100px 20px;">
+  <div class="container">
+    <h1 class="display-4 mb-3">Explore Uganda & Rwanda with Brian Tours</h1>
+    <p class="lead mb-4">Your Adventure Starts Here</p>
+    <a href="#booking" class="btn btn-primary btn-lg">Book Your Trip</a>
+  </div>
+</section>
+
+<!-- Why Book With Us -->
+<section id="services" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Why Book With Us</h2>
+    <div class="row text-center">
+      <div class="col-md-3 mb-3">
+        <i class="fa fa-map-marker fa-3x mb-2"></i>
+        <h4>Expert Guides</h4>
+        <p>Knowledgeable guides to make your safari unforgettable.</p>
+      </div>
+      <div class="col-md-3 mb-3">
+        <i class="fa fa-clock-o fa-3x mb-2"></i>
+        <h4>Flexible Tours</h4>
+        <p>Customize your itinerary to suit your needs.</p>
+      </div>
+      <div class="col-md-3 mb-3">
+        <i class="fa fa-dollar fa-3x mb-2"></i>
+        <h4>Best Deals</h4>
+        <p>Affordable packages with top-quality service.</p>
+      </div>
+      <div class="col-md-3 mb-3">
+        <i class="fa fa-globe fa-3x mb-2"></i>
+        <h4>Regional Expertise</h4>
+        <p>Deep knowledge of Uganda and Rwanda’s top destinations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Us -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="https://via.placeholder.com/600x400?text=About+Us" class="img-fluid" alt="About Brian Tours" />
+      </div>
+      <div class="col-md-6">
+        <h2>About Brian Tours</h2>
+        <p>Brian Tours is a trusted travel company specializing in Uganda and Rwanda safaris, gorilla trekking, wildlife adventures, and cultural tours. Our mission is to provide memorable experiences in these beautiful countries, guided by local expertise and personalized service.</p>
+        <a href="#contact" class="btn btn-outline-primary mt-3">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Destinations -->
+<section id="destinations" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Top Destinations: Uganda & Rwanda</h2>
+    <div class="row">
+      <!-- Uganda -->
+      <div class="col-md-6 mb-3">
+        <div class="card">
+          <img src="https://via.placeholder.com/600x400?text=Uganda" class="card-img-top" alt="Uganda" />
+          <div class="card-body">
+            <h5 class="card-title">Uganda</h5>
+            <p class="card-text">Home to mountain gorillas, national parks, and friendly tribes. Experience the Pearl of Africa with us.</p>
+            <a href="#" class="btn btn-primary btn-sm">Explore Uganda</a>
+          </div>
+        </div>
+      </div>
+      <!-- Rwanda -->
+      <div class="col-md-6 mb-3">
+        <div class="card">
+          <img src="https://via.placeholder.com/600x400?text=Rwanda" class="card-img-top" alt="Rwanda" />
+          <div class="card-body">
+            <h5 class="card-title">Rwanda</h5>
+            <p class="card-text">Famous for mountain gorillas, Akagera National Park, and vibrant culture. Discover Rwanda with us.</p>
+            <a href="#" class="btn btn-primary btn-sm">Explore Rwanda</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Tours -->
+<section id="tours" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Featured Tours in Uganda & Rwanda</h2>
+    <div class="row gy-4">
+      <!-- Tour 1 -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/400x250?text=Gorilla+Trekking" class="card-img-top" alt="Gorilla Trekking" />
+          <div class="card-body">
+            <h5 class="card-title">Uganda Gorilla Trekking Safari</h5>
+            <p class="card-text">Experience the magic of mountain gorillas in Uganda's lush forests.</p>
+            <a href="#" class="btn btn-outline-primary">More Details</a>
+          </div>
+        </div>
+      </div>
+      <!-- Tour 2 -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/400x250?text=Wildlife+Safari" class="card-img-top" alt="Wildlife Safari" />
+          <div class="card-body">
+            <h5 class="card-title">Rwanda Wildlife & Gorilla Safari</h5>
+            <p class="card-text">Discover Rwanda's mountain gorillas, Akagera National Park, and diverse wildlife.</p>
+            <a href="#" class="btn btn-outline-primary">More Details</a>
+          </div>
+        </div>
+      </div>
+      <!-- Tour 3 -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/400x250?text=Serengeti" class="card-img-top" alt="Serengeti" />
+          <div class="card-body">
+            <h5 class="card-title">Combine Uganda & Rwanda Adventure</h5>
+            <p>Experience a combined tour across Uganda and Rwanda for the ultimate wildlife adventure.</p>
+            <a href="#" class="btn btn-outline-primary">More Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="mb-4">Get in Touch</h2>
+    <p><i class="fa fa-phone"></i> +256 780 477 003</p>
+    <p><i class="fa fa-envelope"></i> info@briantours.com</p>
+    <p><i class="fa fa-map-marker"></i> 123 Safari Road, Kampala, Uganda</p>
+    <a href="#booking" class="btn btn-primary mt-3">Inquire Now</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4">
+  <div class="container text-center">
+    <p>&copy; 2025 <a href="#" class="text-white">Brian Tours Ltd</a>. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script>
+  // Toggle mobile menu
+  $('#menu-toggle').click(function() {
+    $('#mobileMenu').toggle();
+  });
+</script>
+
+</body>
+</html>
